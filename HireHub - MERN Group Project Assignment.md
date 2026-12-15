@@ -7,7 +7,7 @@ MERN Stack Group Project Assignment
 | Project type | Full Stack Web Application (MERN) |
 | Category | Recruitment / HR-Tech |
 | Team size | 3 to 4 students |
-| Duration | 4 weeks |
+| Duration | 2 weeks |
 | Difficulty | Intermediate |
 | Core scope | Only topics taught in class |
 | Advanced features | Optional bonus. AI and research are allowed |
