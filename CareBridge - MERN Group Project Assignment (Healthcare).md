@@ -386,15 +386,6 @@ Git rules:
 
 One member should own the shared pieces first (project setup, error handler, auth middleware, axios setup) and finish them in the first 3 days so that everyone can build on them.
 
-## 13. Development Plan
-
-| Week | Goal |
-| --- | --- |
-| Week 1 | Team and role split, wireframes, database schema, GitHub repo, backend skeleton, authentication, protected routes in React, specializations |
-| Week 2 | Doctor profile and verification, doctor search with filters, availability and slot generation, uploads, doctor pages in React |
-| Week 3 | Appointment booking and status workflow, prescriptions, medical records and sharing, reviews, dashboards, admin panel |
-| Week 4 | Validation, error handling, business rule testing, Postman collection, deployment, README, demo video |
-
 ## 14. Submission Checklist
 
 - GitHub repository link with clean commit history and Pull Requests.
